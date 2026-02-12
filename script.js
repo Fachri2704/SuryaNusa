@@ -33,22 +33,22 @@ if (themeToggle) {
   });
 }
 
-const calcForm = document.getElementById("calcForm");
-const calcResult = document.getElementById("calcResult");
+// const calcForm = document.getElementById("calcForm");
+// const calcResult = document.getElementById("calcResult");
 
-if (calcForm) {
-  calcForm.addEventListener("submit", (event) => {
-    event.preventDefault();
-    const bill = Number(document.getElementById("bill").value || 0);
-    if (bill <= 0) {
-      calcResult.textContent = "Masukkan nilai tagihan yang valid.";
-      return;
-    }
-    const savings = Math.round(bill * 0.32);
-    const yearly = savings * 12;
-    calcResult.textContent = `Estimasi penghematan sekitar Rp ${savings.toLocaleString("id-ID")} per bulan atau Rp ${yearly.toLocaleString("id-ID")} per tahun.`;
-  });
-}
+// if (calcForm) {
+//   calcForm.addEventListener("submit", (event) => {
+//     event.preventDefault();
+//     const bill = Number(document.getElementById("bill").value || 0);
+//     if (bill <= 0) {
+//       calcResult.textContent = "Masukkan nilai tagihan yang valid.";
+//       return;
+//     }
+//     const savings = Math.round(bill * 0.32);
+//     const yearly = savings * 12;
+//     calcResult.textContent = `Estimasi penghematan sekitar Rp ${savings.toLocaleString("id-ID")} per bulan atau Rp ${yearly.toLocaleString("id-ID")} per tahun.`;
+//   });
+// }
 
 const revealItems = document.querySelectorAll("section, .panel-card, .service-card, .project-card, .testimonial-grid article");
 
